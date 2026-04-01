@@ -1,0 +1,14 @@
+{
+  "kind": "singleType",
+  "collectionName": "hero_subtitle_ens",
+  "info": {
+    "singularName": "hero-subtitle-en",
+    "pluralName": "hero-subtitle-ens",
+    "displayName": "Hero_subtitle_en"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {}
+}

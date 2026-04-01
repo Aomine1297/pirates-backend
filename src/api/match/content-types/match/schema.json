@@ -1,0 +1,53 @@
+{
+  "kind": "collectionType",
+  "collectionName": "matches",
+  "info": {
+    "singularName": "match",
+    "pluralName": "matches",
+    "displayName": "Match"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Match_date": {
+      "type": "datetime"
+    },
+    "Opponent_name": {
+      "type": "text"
+    },
+    "Result": {
+      "type": "text"
+    },
+    "Location": {
+      "type": "text"
+    },
+    "Pirates_score": {
+      "type": "integer"
+    },
+    "Opponent_score": {
+      "type": "integer"
+    },
+    "Pirates_logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "Opponent_logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "singleType",
+  "collectionName": "hero_subtile_mns",
+  "info": {
+    "singularName": "hero-subtile-mn",
+    "pluralName": "hero-subtile-mns",
+    "displayName": "Hero_subtile_mn"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {}
+}

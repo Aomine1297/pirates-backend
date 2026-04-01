@@ -1,0 +1,14 @@
+{
+  "kind": "singleType",
+  "collectionName": "contact_phones",
+  "info": {
+    "singularName": "contact-phone",
+    "pluralName": "contact-phones",
+    "displayName": "Contact_phone"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {}
+}

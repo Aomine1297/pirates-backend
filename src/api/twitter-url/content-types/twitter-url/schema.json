@@ -1,0 +1,14 @@
+{
+  "kind": "singleType",
+  "collectionName": "twitter_urls",
+  "info": {
+    "singularName": "twitter-url",
+    "pluralName": "twitter-urls",
+    "displayName": "Twitter_url"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {}
+}

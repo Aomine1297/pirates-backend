@@ -1,0 +1,14 @@
+{
+  "kind": "singleType",
+  "collectionName": "about_mns",
+  "info": {
+    "singularName": "about-mn",
+    "pluralName": "about-mns",
+    "displayName": "About_mn"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {}
+}

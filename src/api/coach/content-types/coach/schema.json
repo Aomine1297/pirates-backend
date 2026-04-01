@@ -1,0 +1,43 @@
+{
+  "kind": "collectionType",
+  "collectionName": "coaches",
+  "info": {
+    "singularName": "coach",
+    "pluralName": "coaches",
+    "displayName": "Coach"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Name_en": {
+      "type": "text"
+    },
+    "Name_mn": {
+      "type": "text"
+    },
+    "Role_mn": {
+      "type": "text"
+    },
+    "Role_en": {
+      "type": "text"
+    },
+    "Bio_en": {
+      "type": "text"
+    },
+    "Bio_mn": {
+      "type": "text"
+    },
+    "Image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

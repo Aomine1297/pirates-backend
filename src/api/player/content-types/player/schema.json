@@ -1,0 +1,46 @@
+{
+  "kind": "collectionType",
+  "collectionName": "players",
+  "info": {
+    "singularName": "player",
+    "pluralName": "players",
+    "displayName": "Player"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Number": {
+      "type": "integer"
+    },
+    "Name_mn": {
+      "type": "text"
+    },
+    "Name_en": {
+      "type": "text"
+    },
+    "Position_mn": {
+      "type": "text"
+    },
+    "Position_en": {
+      "type": "text"
+    },
+    "Bio_en": {
+      "type": "text"
+    },
+    "Bio_mn": {
+      "type": "text"
+    },
+    "Image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}
